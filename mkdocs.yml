@@ -116,15 +116,17 @@ nav:
       - "Multi-tenant agent sandboxes": trust/multi-tenant-agent-sandboxes.md
       - "Mechanistic interpretability": trust/mechanistic-interpretability.md
       - "Explanations and faithful reasoning": trust/explanations-and-faithful-reasoning.md
+  - "Hardware":
+      - hardware/index.md
+      - "GPUs and memory math": hardware/gpus-and-memory-math.md
+      - "Numerical formats and GPU generations": hardware/numerical-formats-and-gpu-generations.md
+      - "Scale-up and scale-out": hardware/scale-up-and-scale-out.md
   - "Infrastructure":
       - infrastructure/index.md
       - "Prefill, decode, the KV cache, and sampling": infrastructure/prefill-decode-the-kv-cache-and-sampling.md
       - "Serving a model and measuring it": infrastructure/serving-a-model-and-measuring-it.md
       - "Quantisation, speculative decoding, and parallelism": infrastructure/quantisation-speculative-decoding-and-parallelism.md
       - "Model routing and cascades": infrastructure/model-routing-and-cascades.md
-      - "GPUs and memory math": infrastructure/gpus-and-memory-math.md
-      - "Numerical formats and GPU generations": infrastructure/numerical-formats-and-gpu-generations.md
-      - "Scale-up and scale-out": infrastructure/scale-up-and-scale-out.md
       - "Training parallelism": infrastructure/training-parallelism.md
       - "Model serving on Kubernetes": infrastructure/model-serving-on-kubernetes.md
       - "Inference-aware routing": infrastructure/inference-aware-routing.md
@@ -169,3 +171,8 @@ extra_css:
 
 plugins:
   - search
+  - redirects:
+      redirect_maps:
+        infrastructure/gpus-and-memory-math.md: hardware/gpus-and-memory-math.md
+        infrastructure/numerical-formats-and-gpu-generations.md: hardware/numerical-formats-and-gpu-generations.md
+        infrastructure/scale-up-and-scale-out.md: hardware/scale-up-and-scale-out.md

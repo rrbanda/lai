@@ -42,4 +42,4 @@ The weights still have to fit, from the previous page. The scheduler does not ad
 ## Go further
 
 - [Kubernetes, Schedule GPUs](https://kubernetes.io/docs/tasks/manage-gpus/scheduling-gpus/)
-- [GPUs and memory math](gpus-and-memory-math.md)
+- [GPUs and memory math](../hardware/gpus-and-memory-math.md)

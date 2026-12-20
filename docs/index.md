@@ -49,11 +49,19 @@ Stop after the case and you still have the idea. Finish the last three and you c
 
     [:octicons-arrow-right-24: Open](trust/index.md)
 
+-   :material-chip: **Hardware**
+
+    ---
+
+    The chip, its memory, and the fabric between chips.
+
+    [:octicons-arrow-right-24: Open](hardware/index.md)
+
 -   :material-server: **Infrastructure**
 
     ---
 
-    How a model is served, scheduled, and paid for in chips.
+    How a model is served, scheduled, and kept running.
 
     [:octicons-arrow-right-24: Open](infrastructure/index.md)
 

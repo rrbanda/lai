@@ -43,4 +43,4 @@ Narayanan et al. describe data, tensor, and pipeline parallelism as the three cu
 
 - [Narayanan et al., Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://arxiv.org/abs/2104.04473)
 - [NVIDIA NCCL collective operations](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html)
-- [Scale-up and scale-out](scale-up-and-scale-out.md)
+- [Scale-up and scale-out](../hardware/scale-up-and-scale-out.md)

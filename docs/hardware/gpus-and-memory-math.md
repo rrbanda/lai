@@ -43,4 +43,4 @@ The weights have to fit, and so does the KV cache. Take 7 billion parameters at 
 
 - [Williams, Waterman, and Patterson, Roofline](https://cacm.acm.org/research/roofline-an-insightful-visual-performance-model-for-multicore-architectures/)
 - [Kwon et al., Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180)
-- [Model routing and cascades](model-routing-and-cascades.md)
+- [Model routing and cascades](../infrastructure/model-routing-and-cascades.md)

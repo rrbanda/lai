@@ -1,0 +1,27 @@
+/* Area names read as groups, and the topics sit under them. */
+.md-nav--primary .md-nav__item--section {
+  margin-top: 0.85rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-nav--primary .md-nav__item--section:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.md-nav--primary .md-nav__item--section > .md-nav {
+  margin-left: 0.15rem;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .md-nav--primary > .md-nav__title {
+    display: none;
+  }
+}

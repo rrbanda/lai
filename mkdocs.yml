@@ -1,0 +1,171 @@
+site_name: lai
+site_description: Short tutorials on how modern AI systems work.
+site_url: https://rrbanda.github.io/lai/
+repo_url: https://github.com/rrbanda/lai
+repo_name: rrbanda/lai
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - "Foundations":
+      - foundations/index.md
+      - "A neuron, a loss, and gradient descent": foundations/neuron.md
+      - "Vectors, matrices, and embeddings": foundations/vectors-matrices-and-embeddings.md
+      - "Distributions and uncertainty": foundations/distributions-and-uncertainty.md
+      - "Generalisation and overfitting": foundations/generalisation-and-overfitting.md
+      - "Tokens": foundations/tokens.md
+      - "Attention and the transformer": foundations/attention-and-the-transformer.md
+      - "Grouped-query and latent attention": foundations/grouped-query-and-latent-attention.md
+      - "Dense models, mixture-of-experts, and context length": foundations/dense-models-mixture-of-experts-and-context-length.md
+      - "State-space models": foundations/state-space-models.md
+      - "Scaling laws": foundations/scaling-laws.md
+      - "From pretraining to an assistant": foundations/from-pretraining-to-an-assistant.md
+      - "Prompting, retrieval, or fine-tuning": foundations/prompting-retrieval-or-fine-tuning.md
+      - "Distillation and synthetic data": foundations/distillation-and-synthetic-data.md
+      - "Reasoning models and test-time compute": foundations/reasoning-models-and-test-time-compute.md
+      - "Verifiers and faithful reasoning": foundations/verifiers-and-faithful-reasoning.md
+  - "Using a model":
+      - using-a-model/index.md
+      - "Prompt anatomy": using-a-model/prompt-anatomy.md
+      - "Chains, versions, and prompt caching": using-a-model/chains-versions-and-prompt-caching.md
+      - "Context windows and context rot": using-a-model/context-windows-and-context-rot.md
+      - "Choosing what stays in context": using-a-model/choosing-what-stays-in-context.md
+      - "Workflows and agents": using-a-model/workflows-and-agents.md
+      - "The agent loop": using-a-model/the-agent-loop.md
+      - "What a harness is": using-a-model/what-a-harness-is.md
+      - "Durable runs": using-a-model/durable-runs.md
+      - "Multi-agent patterns and their failure modes": using-a-model/multi-agent-patterns-and-their-failure-modes.md
+      - "Agent memory": using-a-model/agent-memory.md
+  - "Tools and knowledge":
+      - tools/index.md
+      - "Function calling": tools/function-calling.md
+      - "Designing a tool": tools/designing-a-tool.md
+      - "The Model Context Protocol": tools/the-model-context-protocol.md
+      - "MCP in an organisation": tools/mcp-in-an-organisation.md
+      - "Agent skills": tools/agent-skills.md
+      - "Plugins and distribution": tools/plugins-and-distribution.md
+      - "Retrieval": tools/retrieval.md
+      - "Retrieval and a long context": tools/retrieval-and-a-long-context.md
+      - "Provenance and point-in-time knowledge": tools/provenance-and-point-in-time-knowledge.md
+      - "Knowledge graphs and entity resolution": tools/knowledge-graphs-and-entity-resolution.md
+  - "Quality, safety, and security":
+      - trust/index.md
+      - "Why an evaluation number lies": trust/why-an-evaluation-number-lies.md
+      - "A test with a known answer": trust/a-test-with-a-known-answer.md
+      - "Evaluating an agent": trust/evaluating-an-agent.md
+      - "Metrics, logs, traces, and SLOs": trust/metrics-logs-traces-and-slos.md
+      - "Helpful, honest, harmless": trust/helpful-honest-harmless.md
+      - "Specification gaming and sycophancy": trust/specification-gaming-and-sycophancy.md
+      - "Control and monitoring": trust/control-and-monitoring.md
+      - "Untrusted text and tool use": trust/untrusted-text-and-tool-use.md
+      - "Guardrails and scanners": trust/guardrails-and-scanners.md
+      - "Identity and least privilege": trust/identity-and-least-privilege.md
+      - "Linux isolation primitives": trust/linux-isolation-primitives.md
+      - "Sandbox runtimes": trust/sandbox-runtimes.md
+      - "A sandbox on Kubernetes": trust/a-sandbox-on-kubernetes.md
+      - "Credentials and egress": trust/credentials-and-egress.md
+      - "Multi-tenant agent sandboxes": trust/multi-tenant-agent-sandboxes.md
+      - "Mechanistic interpretability": trust/mechanistic-interpretability.md
+      - "Explanations and faithful reasoning": trust/explanations-and-faithful-reasoning.md
+  - "Infrastructure":
+      - infrastructure/index.md
+      - "Prefill, decode, the KV cache, and sampling": infrastructure/prefill-decode-the-kv-cache-and-sampling.md
+      - "Serving a model and measuring it": infrastructure/serving-a-model-and-measuring-it.md
+      - "Quantisation, speculative decoding, and parallelism": infrastructure/quantisation-speculative-decoding-and-parallelism.md
+      - "Model routing and cascades": infrastructure/model-routing-and-cascades.md
+      - "GPUs and memory math": infrastructure/gpus-and-memory-math.md
+      - "Numerical formats and GPU generations": infrastructure/numerical-formats-and-gpu-generations.md
+      - "Scale-up and scale-out": infrastructure/scale-up-and-scale-out.md
+      - "Training parallelism": infrastructure/training-parallelism.md
+      - "Model serving on Kubernetes": infrastructure/model-serving-on-kubernetes.md
+      - "Inference-aware routing": infrastructure/inference-aware-routing.md
+      - "Serving engines": infrastructure/serving-engines.md
+      - "Disaggregated prefill and decode": infrastructure/disaggregated-prefill-and-decode.md
+      - "Scale, availability, and confidential inference": infrastructure/scale-availability-and-confidential-inference.md
+      - "An AI gateway": infrastructure/an-ai-gateway.md
+      - "Agent platforms": infrastructure/agent-platforms.md
+      - "An experiment loop": infrastructure/an-experiment-loop.md
+      - "Releasing and versioning a model change": infrastructure/releasing-and-versioning-a-model-change.md
+  - "Building with agents":
+      - building/index.md
+      - "How a coding agent is put together": building/how-a-coding-agent-is-put-together.md
+      - "Specs, tests, and many sessions": building/specs-tests-and-many-sessions.md
+      - "Vision and documents": building/vision-and-documents.md
+      - "Voice and multimodal retrieval": building/voice-and-multimodal-retrieval.md
+      - "Computer-use agents": building/computer-use-agents.md
+      - "Autonomy and trust": building/autonomy-and-trust.md
+  - "Organisations":
+      - organisations/index.md
+      - "A reference architecture for private models": organisations/a-reference-architecture-for-private-models.md
+      - "Audit trails and governance frameworks": organisations/audit-trails-and-governance-frameworks.md
+      - "Lab release policy": organisations/lab-release-policy.md
+      - "When an AI feature has to earn its place": organisations/when-an-ai-feature-has-to-earn-its-place.md
+      - "What a run costs": organisations/what-a-run-costs.md
+      - "GPU cost and build versus buy": organisations/gpu-cost-and-build-versus-buy.md
+      - "AI patterns in capital markets": organisations/ai-patterns-in-capital-markets.md
+      - "Rules around algorithmic trading": organisations/rules-around-algorithmic-trading.md
+  - "The field":
+      - field/index.md
+      - "Autonomous research loops": field/autonomous-research-loops.md
+      - "How to write a dated view of the field": field/how-to-write-a-dated-view-of-the-field.md
+      - "Long-horizon agents": field/long-horizon-agents.md
+      - "Open and proprietary models": field/open-and-proprietary-models.md
+      - "How to read a lab’s public record": field/how-to-read-a-labs-public-record.md
+      - "Reading NVIDIA’s public record": field/reading-nvidias-public-record.md
+      - "Reading Anthropic’s public record": field/reading-anthropics-public-record.md
+      - "Reading OpenAI’s public record": field/reading-openais-public-record.md
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
